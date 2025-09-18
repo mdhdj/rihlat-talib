@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحليل البيانات في مذكرة البحث باستخدام برنامج SPSS - رحلة طالب</title>
+    <meta name="description" content="دليل شامل لاستخدام برنامج SPSS في تحليل البيانات الإحصائية لمذكرة البحث بطريقة علمية دقيقة">
+    <meta name="keywords" content="SPSS, تحليل البيانات, إحصاء, بحث علمي, مذكرة تخرج, تحليل إحصائي">
+    <meta name="author" content="MiniMax Agent">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="../index.html">رحلة طالب</a></h1>
+                    <span class="tagline">وجهتك للنجاح الأكاديمي</span>
+                </div>
+                <nav class="nav" role="navigation" aria-label="القائمة الرئيسية">
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../index.html#articles">المقالات</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../privacy.html">سياسة الخصوصية</a></li>
+                    </ul>
+                </nav>
+                <div class="search-btn">
+                    <button id="searchToggle" aria-label="البحث"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- حاوية البحث -->
+    <div id="inlineSearchContainer" class="inline-search-container" style="display: none;" role="search">
+        <div class="container">
+            <input type="text" id="inlineSearchInput" placeholder="ابحث عن مقالات أو مواضيع..." aria-label="البحث في الموقع">
+            <div id="inlineSearchResults" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <!-- محتوى المقال -->
+    <main class="article-main">
+        <div class="container">
+            <article class="article-content">
+                <header class="article-header">
+                    <h1>تحليل البيانات في مذكرة البحث باستخدام برنامج SPSS</h1>
+                    <div class="article-meta-full">
+                        <span>11 فبراير 2025</span>
+                        <span>10 دقائق قراءة</span>
+                        <span>تحليل البيانات</span>
+                    </div>
+                </header>
+
+                <div class="article-body">
+                                        <!-- الصورة المميزة للمقال -->
+                    <div class="article-featured-image">
+                        <img src="https://images.pexels.com/photos/1083633/pexels-photo-1083633.jpeg" alt="تحليل البيانات في مذكرة البحث باستخدام برنامج SPSS">
+                    </div>
+
+                    <p>يعد تحليل البيانات الإحصائية جزءاً أساسياً في أي بحث علمي، وبرنامج SPSS (Statistical Package for Social Sciences) من أهم الأدوات المستخدمة في هذا المجال. في هذا المقال، سنقدم دليلاً شاملاً لاستخدام برنامج SPSS في تحليل البيانات لمذكرة البحث.</p>
+
+                    <h2>ما هو برنامج SPSS؟</h2>
+                    <p>SPSS هو برنامج إحصائي متقدم يستخدم لتحليل البيانات في مختلف المجالات الأكاديمية والبحثية. يوفر البرنامج واجهة سهلة الاستخدام ومجموعة واسعة من الأدوات الإحصائية التي تساعد الباحثين في:</p>
+
+                    <ul>
+                        <li>إدارة وتنظيم البيانات</li>
+                        <li>إجراء التحليلات الإحصائية الوصفية والاستنتاجية</li>
+                        <li>إنشاء الرسوم البيانية والجداول</li>
+                        <li>اختبار الفرضيات الإحصائية</li>
+                        <li>تفسير النتائج بطريقة علمية</li>
+                    </ul>
+
+                    <h2>خطوات تحليل البيانات باستخدام SPSS</h2>
+
+                    <h3>1. تحضير البيانات</h3>
+                    <p>قبل البدء في التحليل، يجب تحضير البيانات بشكل صحيح:</p>
+                    <ul>
+                        <li><strong>إنشاء قاعدة البيانات:</strong> تنظيم البيانات في شكل جدول يحتوي على الصفوف (الحالات) والأعمدة (المتغيرات)</li>
+                        <li><strong>تعريف المتغيرات:</strong> تحديد نوع كل متغير (رقمي، نصي، ترتيبي)</li>
+                        <li><strong>تنظيف البيانات:</strong> فحص البيانات والتعامل مع القيم المفقودة أو الخاطئة</li>
+                    </ul>
+
+                    <h3>2. إدخال البيانات إلى SPSS</h3>
+                    <p>يمكن إدخال البيانات إلى SPSS بعدة طرق:</p>
+                    <ul>
+                        <li>الإدخال المباشر في محرر البيانات</li>
+                        <li>استيراد البيانات من Excel أو ملفات أخرى</li>
+                        <li>نسخ البيانات من مصادر أخرى</li>
+                    </ul>
+
+                    <h3>3. التحليل الوصفي</h3>
+                    <p>التحليل الوصفي يقدم ملخصاً عن خصائص البيانات الأساسية:</p>
+                    <ul>
+                        <li><strong>المتوسطات:</strong> المتوسط الحسابي، الوسيط، المنوال</li>
+                        <li><strong>مقاييس التشتت:</strong> الانحراف المعياري، المدى، التباين</li>
+                        <li><strong>التوزيعات:</strong> جداول التكرار والنسب المئوية</li>
+                    </ul>
+
+                    <h3>4. التحليل الاستنتاجي</h3>
+                    <p>يساعد في اختبار الفرضيات واستخلاص النتائج:</p>
+                    <ul>
+                        <li><strong>اختبارات الفروق:</strong> T-test، ANOVA</li>
+                        <li><strong>اختبارات العلاقة:</strong> معامل الارتباط، الانحدار</li>
+                        <li><strong>الاختبارات اللامعلمية:</strong> Chi-square، Mann-Whitney</li>
+                    </ul>
+
+                    <h2>أهم الاختبارات الإحصائية في SPSS</h2>
+
+                    <h3>اختبار T للعينة الواحدة</h3>
+                    <p>يستخدم لمقارنة متوسط العينة بقيمة معينة مفترضة.</p>
+
+                    <h3>اختبار T للعينتين المستقلتين</h3>
+                    <p>يقارن بين متوسطين لمجموعتين مختلفتين.</p>
+
+                    <h3>تحليل التباين (ANOVA)</h3>
+                    <p>يقارن بين متوسطات أكثر من مجموعتين.</p>
+
+                    <h3>معامل الارتباط</h3>
+                    <p>يقيس قوة واتجاه العلاقة بين متغيرين.</p>
+
+                    <h3>تحليل الانحدار</h3>
+                    <p>يدرس العلاقة التنبؤية بين المتغير التابع والمتغيرات المستقلة.</p>
+
+                    <h2>نصائح عملية لاستخدام SPSS</h2>
+
+                    <blockquote>
+                        <strong>نصيحة مهمة:</strong> احرص دائماً على فهم طبيعة بياناتك قبل اختيار الاختبار الإحصائي المناسب.
+                    </blockquote>
+
+                    <ul>
+                        <li><strong>احفظ عملك باستمرار:</strong> قم بحفظ ملفات البيانات والنتائج بشكل منتظم</li>
+                        <li><strong>استخدم التسميات الوصفية:</strong> أعط أسماءً واضحة للمتغيرات والقيم</li>
+                        <li><strong>وثق إجراءاتك:</strong> اكتب ملاحظات حول الخطوات المتبعة</li>
+                        <li><strong>تحقق من الافتراضات:</strong> تأكد من تحقق شروط الاختبار الإحصائي</li>
+                        <li><strong>فسر النتائج بعناية:</strong> لا تعتمد على النتائج الإحصائية وحدها</li>
+                    </ul>
+
+                    <h2>كيفية تفسير النتائج</h2>
+
+                    <h3>مستوى الدلالة الإحصائية</h3>
+                    <p>عادة ما يتم استخدام مستوى دلالة 0.05، حيث:</p>
+                    <ul>
+                        <li>إذا كانت p < 0.05: النتيجة دالة إحصائياً</li>
+                        <li>إذا كانت p ≥ 0.05: النتيجة غير دالة إحصائياً</li>
+                    </ul>
+
+                    <h3>حجم التأثير</h3>
+                    <p>لا يكفي الاعتماد على الدلالة الإحصائية وحدها، بل يجب النظر إلى حجم التأثير العملي.</p>
+
+                    <h2>أخطاء شائعة يجب تجنبها</h2>
+
+                    <ul>
+                        <li><strong>عدم فحص البيانات:</strong> تجاهل القيم الشاذة أو المفقودة</li>
+                        <li><strong>اختيار اختبار خاطئ:</strong> عدم مراعاة طبيعة البيانات</li>
+                        <li><strong>سوء التفسير:</strong> الخلط بين الدلالة الإحصائية والأهمية العملية</li>
+                        <li><strong>التعميم المفرط:</strong> تعميم النتائج خارج نطاق العينة</li>
+                    </ul>
+
+                    <h2>الخاتمة</h2>
+                    <p>برنامج SPSS أداة قوية لتحليل البيانات في البحث العلمي، لكن الأهم هو فهم المبادئ الإحصائية الأساسية قبل استخدام البرنامج. احرص على التعلم التدريجي والممارسة المستمرة لتتقن استخدام هذه الأداة المهمة في رحلتك البحثية.</p>
+
+                    <div class="call-to-action">
+                        <h3>هل تحتاج لمساعدة إضافية؟</h3>
+                        <p>تصفح مقالاتنا الأخرى حول منهجية البحث العلمي وأدوات التحليل الإحصائي</p>
+                        <a href="../index.html#articles" class="btn-cta">تصفح المقالات</a>
+                    </div>
+                </div>
+
+                <!-- قسم شارك المقال -->
+                <section class="share-article">
+                    <h3>شارك هذا المقال</h3>
+                    <div class="share-buttons">
+                        <a href="#" class="share-btn facebook" onclick="shareOnFacebook()">
+                            <i class="fab fa-facebook-f"></i>
+                            فيسبوك
+                        </a>
+                        <a href="#" class="share-btn whatsapp" onclick="shareOnWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            واتساب
+                        </a>
+                        <a href="#" class="share-btn copy" onclick="copyLink()" id="copyBtn">
+                            <i class="fas fa-link"></i>
+                            نسخ الرابط
+                        </a>
+                    </div>
+                </section>
+
+                <!-- مقالات ذات صلة -->
+                <section class="related-articles">
+                    <h3>مقالات ذات صلة</h3>
+                    <div class="related-grid">
+                        <div class="related-card">
+                            <h4><a href="article7.html">أفضل أدوات جمع البيانات لنجاح البحث العلمي</a></h4>
+                            <p>تعرف على أهم الأدوات والتقنيات المستخدمة في جمع البيانات للبحث العلمي</p>
+                        </div>
+                        <div class="related-card">
+                            <h4><a href="article9.html">المنهج الكمي والمنهج النوعي في البحث العلمي</a></h4>
+                            <p>مقارنة شاملة بين المنهجين الكمي والنوعي في البحث العلمي</p>
+                        </div>
+                        <div class="related-card">
+                            <h4><a href="article8.html">دليلك المنهجي لتصميم استبيان بحثي ناجح في الجزائر</a></h4>
+                            <p>خطوات عملية لتصميم استبيان بحثي فعال يناسب البيئة الجزائرية</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>رحلة طالب</h3>
+                    <p>وجهة الطالب: موقع شامل للطلاب، يقدم نصائح وإرشادات للنجاح الأكاديمي والمهني</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="../index.html#articles">المقالات</a></li>
+                        <li><a href="../about.html">من نحن</a></li>
+                        <li><a href="../privacy.html">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 رحلة طالب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button id="scrollToTop" class="scroll-top" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/share.js"></script>
+</body>
+</html>
